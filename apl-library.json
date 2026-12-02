@@ -1,0 +1,20 @@
+{
+  "name": "ldap3",
+  "package": "ldap3",
+  "version": "1.0.0",
+  "title": "مكتبة ldap3 — عميل LDAP للغة APL",
+  "description": "عميل LDAP. كلمات عربية للغة APL تلف حزمة ldap3.",
+  "entry": "ldap3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ldap3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ldap3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ldap3"
+}
